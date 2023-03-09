@@ -1,4 +1,4 @@
-## Directions
+# Directions
 - Click or tab & space the top left moon button to toggle between dark, light or device mode.
 - Click or tab & space the top right mermaid button to bring up settings
 - Mouse inside the typing area to type
