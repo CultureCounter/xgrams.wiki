@@ -3,13 +3,13 @@
 - Click or tab & space the top right mermaid button to bring up settings
 - Mouse inside the typing area to type
 
-## Typing
+# Typing
 - Type the phrase shown
 - Backspace to correct mistakes
 - Mistakes force a retype of the current line
 - Sounds are available for feedback on correct / incorrect letters and line completion
 
-## Settings
+# Settings
 ### Source
 - nGrams come from the Google Corpus
 - Pangrams mostly come from the [Clagnut Pangram Rescue Society](https://clagnut.com/blog/2380), and a few other sources and I made a califragilistic one.
